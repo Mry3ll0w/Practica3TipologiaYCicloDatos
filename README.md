@@ -13,4 +13,4 @@ Antonio Roldan Andrade
 - LICENSE: licencia del repositorio.
 
 # Instalacion de dependencias
-Se necesita RStudio
+Se necesita RStudio, o la terminal de R para poder ejecutar Rscript. No se requieren ningun tipo de librerias extras.
